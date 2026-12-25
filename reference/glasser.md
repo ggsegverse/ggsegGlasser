@@ -34,22 +34,22 @@ glasser()
 #> Type: cortical
 #> Regions: 180
 #> Hemispheres: left, right
-#> Views: inferior, lateral, superior, medial
+#> Views: inferior, medial, lateral, superior
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi region        label
-#> 1  left     V1  lh_L_V1_ROI
-#> 2  left    MST lh_L_MST_ROI
-#> 3  left     V6  lh_L_V6_ROI
-#> 4  left     V2  lh_L_V2_ROI
-#> 5  left     V3  lh_L_V3_ROI
-#> 6  left     V4  lh_L_V4_ROI
-#> 7  left     V8  lh_L_V8_ROI
-#> 8  left      4   lh_L_4_ROI
-#> 9  left     3b  lh_L_3b_ROI
-#> 10 left    FEF lh_L_FEF_ROI
+#>    hemi region        label   display
+#> 1  left     v1  lh_L_V1_ROI  L_V1_ROI
+#> 2  left    mst lh_L_MST_ROI L_MST_ROI
+#> 3  left     v6  lh_L_V6_ROI  L_V6_ROI
+#> 4  left     v2  lh_L_V2_ROI  L_V2_ROI
+#> 5  left     v3  lh_L_V3_ROI  L_V3_ROI
+#> 6  left     v4  lh_L_V4_ROI  L_V4_ROI
+#> 7  left     v8  lh_L_V8_ROI  L_V8_ROI
+#> 8  left      4   lh_L_4_ROI   L_4_ROI
+#> 9  left     3b  lh_L_3b_ROI  L_3b_ROI
+#> 10 left    fef lh_L_FEF_ROI L_FEF_ROI
 #> ... with 350 more rows
 plot(glasser())
 ```
