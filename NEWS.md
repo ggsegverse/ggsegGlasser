@@ -1,3 +1,9 @@
+# ggsegGlasser 2.0.5
+
+* `glasser` is rebuilt with the current ggseg.extra pipeline as an S7
+  `ggseg_atlas`; `region` now follows the label/region/display contract and
+  `display` keeps the source spelling. Requires ggseg.formats >= 0.0.4.9073.
+
 # ggsegGlasser 2.0.4
 
 - Atlas 2D geometry migrated to the sf-optional `brain_polygons` format
