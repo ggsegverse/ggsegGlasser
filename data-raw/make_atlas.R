@@ -28,14 +28,14 @@ glasser <- create_cortical_from_annotation(
   input_annot = annot_files,
   atlas_name = "glasser",
   output_dir = "data-raw",
-  tolerance = 0,
   skip_existing = TRUE,
   cleanup = FALSE
 ) |>
-  atlas_region_contextual("^$|unknown", "label")
-
-glasser$core$region <- gsub("^[LR]_", "", glasser$core$region) |>
-  gsub("_ROI$", "", x = _)
+  # `region` is derived from the label, so it arrives as "v1 roi"; the source
+  # suffix carries no information. `display` keeps the full "L_V1_ROI".
+  atlas_region_rename(" roi$", "", match_on = "region") |>
+  atlas_polish(keep = 0.4, pattern = context_pattern) |>
+  atlas_polish(keep = 0.1, exclude = context_pattern)
 
 print(glasser)
 plot(glasser)
