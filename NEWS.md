@@ -1,4 +1,4 @@
-# ggsegGlasser 2.0.5
+# ggsegGlasser 3.0.0
 
 * `glasser` is rebuilt with the current ggseg.extra pipeline as an S7
   `ggseg_atlas`; `region` now follows the label/region/display contract and
