@@ -150,7 +150,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "4607.392KB",
+  "fileSize": "4607.405KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegGlasser/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegGlasser/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegGlasser/actions/workflows/R-CMD-check.yaml"
