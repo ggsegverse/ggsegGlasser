@@ -4,6 +4,7 @@
   "identifier": "ggsegGlasser",
   "description": "Glasser multi-modal cortical parcellation (HCP) atlas for the 'ggseg' ecosystem. Provides a unified 'ggseg_atlas' object with 2D polygon geometry for use with 'ggseg'.",
   "name": "ggsegGlasser: Glasser Atlas for the 'ggsegverse' Ecosystem",
+  "relatedLink": "https://ggsegverse.github.io/ggsegGlasser/",
   "codeRepository": "https://github.com/ggsegverse/ggsegGlasser",
   "issueTracker": "https://github.com/ggsegverse/ggsegGlasser/issues",
   "license": "https://spdx.org/licenses/MIT",
@@ -150,7 +151,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "4607.405KB",
+  "fileSize": "5079.303KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegGlasser/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegGlasser/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegGlasser/actions/workflows/R-CMD-check.yaml"
