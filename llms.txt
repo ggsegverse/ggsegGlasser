@@ -36,6 +36,7 @@ pak::pak("ggsegverse/ggsegGlasser")
 ``` r
 
 library(ggseg)
+library(ggseg.formats)
 library(ggsegGlasser)
 
 plot(glasser())
