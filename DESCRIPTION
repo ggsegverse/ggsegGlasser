@@ -1,6 +1,6 @@
 Package: ggsegGlasser
 Title: Glasser Atlas for the 'ggsegverse' Ecosystem
-Version: 3.0.0
+Version: 3.0.1
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
@@ -10,7 +10,7 @@ Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     role = c("aut"),
                     comment = c(ORCID = "0000-0001-9997-9156")))
 Description: Glasser multi-modal cortical parcellation (HCP) atlas for the
-    'ggseg' ecosystem. Provides a unified 'ggseg_atlas' object with 2D polygon
+    'ggsegverse' ecosystem. Provides a unified 'ggseg_atlas' object with 2D polygon
     geometry for use with 'ggseg'.
 License: MIT + file LICENSE
 Encoding: UTF-8
