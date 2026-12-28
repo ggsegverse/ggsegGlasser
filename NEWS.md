@@ -1,3 +1,7 @@
+# ggsegGlasser 3.0.1
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegGlasser 3.0.0
 
 * `glasser` is rebuilt with the current ggseg.extra pipeline as an S7
