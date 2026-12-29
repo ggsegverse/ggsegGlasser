@@ -30,7 +30,7 @@ Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats,
     ggsegverse/ggseg3d
-URL: https://github.com/ggsegverse/ggsegGlasser
+URL: https://ggsegverse.github.io/ggsegGlasser/, https://github.com/ggsegverse/ggsegGlasser
 BugReports: https://github.com/ggsegverse/ggsegGlasser/issues
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
