@@ -14,13 +14,13 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegGlasser/blob/main/DESCRIPTION)
 
 Mowinckel A, Vidal-Piñeiro D (2026). *ggsegGlasser: Glasser Atlas for
-the 'ggsegverse' Ecosystem*. R package version 3.0.0,
+the 'ggsegverse' Ecosystem*. R package version 3.0.1,
 <https://ggsegverse.github.io/ggsegGlasser/>.
 
     @Manual{,
       title = {ggsegGlasser: Glasser Atlas for the 'ggsegverse' Ecosystem},
       author = {Athanasia Mo Mowinckel and Didac Vidal-Piñeiro},
       year = {2026},
-      note = {R package version 3.0.0},
+      note = {R package version 3.0.1},
       url = {https://ggsegverse.github.io/ggsegGlasser/},
     }
